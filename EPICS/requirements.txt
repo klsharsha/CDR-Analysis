@@ -1,0 +1,12 @@
+Flask
+Flask-CORS
+pandas
+numpy
+pymongo
+python-dotenv
+google-generativeai
+reportlab
+plotly
+kaleido
+networkx
+gunicorn # for production deployment

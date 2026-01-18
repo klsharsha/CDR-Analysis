@@ -1,0 +1,11 @@
+flask
+flask-cors
+pandas
+numpy
+plotly
+networkx
+reportlab
+kaleido
+pymongo
+python-dotenv
+google-generativeai
